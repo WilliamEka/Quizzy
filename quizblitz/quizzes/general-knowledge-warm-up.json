@@ -1,0 +1,107 @@
+{
+  "title": "General Knowledge Warm-up",
+  "timeLimit": 20,
+  "questions": [
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": [
+        "Venus",
+        "Jupiter",
+        "Mars",
+        "Mercury"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What is the largest ocean on Earth?",
+      "options": [
+        "Atlantic",
+        "Pacific",
+        "Indian",
+        "Arctic"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "How many sides does a hexagon have?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 1,
+      "time": 15
+    },
+    {
+      "question": "What is the chemical symbol for gold?",
+      "options": [
+        "Go",
+        "Gd",
+        "Au",
+        "Ag"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Who painted the Mona Lisa?",
+      "options": [
+        "Michelangelo",
+        "Raphael",
+        "Vincent van Gogh",
+        "Leonardo da Vinci"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What is the largest island in the world?",
+      "options": [
+        "Greenland",
+        "Borneo",
+        "New Guinea",
+        "Madagascar"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "True or false: sound travels faster in water than in air.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "time": 10
+    },
+    {
+      "question": "Which gas do plants take in from the air for photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Komodo dragons live in the wild in which country?",
+      "options": [
+        "Indonesia",
+        "Philippines",
+        "Malaysia",
+        "Thailand"
+      ],
+      "answer": 0,
+      "time": 15
+    },
+    {
+      "question": "How many minutes are there in one day?",
+      "options": [
+        "1,240",
+        "1,440",
+        "1,640",
+        "1,840"
+      ],
+      "answer": 1
+    }
+  ]
+}

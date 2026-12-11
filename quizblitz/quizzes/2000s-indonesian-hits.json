@@ -1,0 +1,161 @@
+{
+  "title": "2000s Indonesian Hits",
+  "timeLimit": 10,
+  "questions": [
+    {
+      "question": "Who released \"Mungkin Nanti\" (2004)?",
+      "options": [
+        "Peterpan",
+        "Ungu",
+        "Samsons",
+        "Letto"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which band is behind \"Pelangi di Matamu\"?",
+      "options": [
+        "Dewa 19",
+        "Jamrud",
+        "Padi",
+        "Slank"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "\"Kenangan Terindah\" (2006) made which band famous?",
+      "options": [
+        "Ungu",
+        "Kangen Band",
+        "Samsons",
+        "ST12"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Who released \"Kekasih Gelapku\" (2007)?",
+      "options": [
+        "Peterpan",
+        "Letto",
+        "Nidji",
+        "Ungu"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "\"Sebelum Cahaya\" (2007) is a hit by…",
+      "options": [
+        "Letto",
+        "D'Masiv",
+        "Samsons",
+        "Padi"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Which band sang the theme song of the 2008 film Laskar Pelangi?",
+      "options": [
+        "Peterpan",
+        "Nidji",
+        "Sheila on 7",
+        "Ungu"
+      ],
+      "answer": 1,
+      "time": 12
+    },
+    {
+      "question": "Cokelat's \"Bendera\" was written by a guitarist from which band?",
+      "options": [
+        "Dewa 19",
+        "Padi",
+        "Sheila on 7",
+        "Gigi"
+      ],
+      "answer": 2,
+      "time": 12
+    },
+    {
+      "question": "In 2012, Peterpan changed its name to…",
+      "options": [
+        "NOAH",
+        "Nidji",
+        "Naff",
+        "Nano"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "🌈 + 👀 = which Jamrud hit?",
+      "options": [
+        "Surti Tejo",
+        "Pelangi di Matamu",
+        "Ningrat",
+        "Selamat Ulang Tahun"
+      ],
+      "answer": 1,
+      "time": 12
+    },
+    {
+      "question": "⭐ + 😇☁️ = which Peterpan album (2004)?",
+      "options": [
+        "Taman Langit",
+        "Hari yang Cerah",
+        "Alexandria",
+        "Bintang di Surga"
+      ],
+      "answer": 3,
+      "time": 12
+    },
+    {
+      "question": "\"Sephia\" appears on which Sheila on 7 album?",
+      "options": [
+        "Kisah Klasik Untuk Masa Depan",
+        "07 Des",
+        "Pejantan Tangguh",
+        "Menentukan Arah"
+      ],
+      "answer": 0,
+      "time": 12
+    },
+    {
+      "question": "Peterpan's debut album Taman Langit came out in…",
+      "options": [
+        "2000",
+        "2001",
+        "2003",
+        "2005"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "Indonesian Idol first aired on RCTI in…",
+      "options": [
+        "2001",
+        "2002",
+        "2003",
+        "2004"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Who was Ungu's lead singer in the 2000s?",
+      "options": [
+        "Pasha",
+        "Ariel",
+        "Duta",
+        "Giring"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Letto comes from which city?",
+      "options": [
+        "Bandung",
+        "Surabaya",
+        "Yogyakarta",
+        "Medan"
+      ],
+      "answer": 2
+    }
+  ]
+}

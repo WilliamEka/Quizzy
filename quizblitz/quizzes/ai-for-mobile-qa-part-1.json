@@ -1,0 +1,106 @@
+{
+  "title": "AI for Mobile QA - Part 1",
+  "timeLimit": 20,
+  "questions": [
+    {
+      "question": "How does nunu.ai's agent 'see' the app or game it tests?",
+      "options": [
+        "Accessibility IDs",
+        "The DOM / element tree",
+        "Only a live video stream of the screen",
+        "The game's source code"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What did the founders' AI do that they uploaded to YouTube during their studies?",
+      "options": [
+        "Play AAA games",
+        "Win a chess tournament",
+        "Write game code",
+        "Design game levels"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Where do agents now perform about as well as humans, or better?",
+      "options": [
+        "Competitive Overwatch",
+        "Complex 3D games",
+        "Simpler mobile UI-navigation games",
+        "Judging if a game is fun"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What was called the most obvious advantage of AI testers?",
+      "options": [
+        "They are cheaper than interns",
+        "They never get bored repeating a test",
+        "They write better bug reports",
+        "They never make mistakes"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which two personas were given as examples for persona-driven testing?",
+      "options": [
+        "A pro gamer and a streamer",
+        "A 70-year-old grandma and a 10-year-old boy",
+        "A developer and a designer",
+        "A new player and a paying whale"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "For the full picture of their players, what do most studios still rely on?",
+      "options": [
+        "AI-generated predictive data",
+        "Focus groups",
+        "App store reviews",
+        "Analytics from real players"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "What are the two testing 'buckets' nunu.ai offers?",
+      "options": [
+        "Unit and integration",
+        "Verification and exploratory discovery",
+        "Load and security",
+        "Alpha and beta"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Beyond bug finding, which area did the investor say this can expand into?",
+      "options": [
+        "Ad auditing",
+        "Server hosting",
+        "Player matchmaking",
+        "Voice acting"
+      ],
+      "answer": 0
+    },
+    {
+      "question": "Why do AI agents need less upkeep than scripted automation?",
+      "options": [
+        "They run only once",
+        "They adapt when menus or screens change",
+        "They skip broken screens",
+        "Scripts are written by AI too"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "What unusual task did the team once give their agent?",
+      "options": [
+        "Book a flight",
+        "Order a burger on Uber Eats to the office",
+        "Post on social media",
+        "Pay an electricity bill"
+      ],
+      "answer": 1
+    }
+  ]
+}
